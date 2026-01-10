@@ -1,0 +1,7 @@
+{
+  "name": "LinguistAI",
+  "description": "A real-time conversational language learning partner powered by Gemini Live API. Practice speaking various languages with an AI tutor that adapts to your proficiency level.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
